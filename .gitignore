@@ -1,0 +1,14 @@
+cat <<EOF > .gitignore
+# Lisp compiled files
+*.fasl
+*.lib
+*.sse2
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Editor backups
+*~
+*.swp
+EOF
